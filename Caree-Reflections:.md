@@ -8,7 +8,9 @@ Updated:  Alot of the frustration I feel is in my own control. There is a need t
 
 ## What questions do you currently have about the tech industry?
 
-What is the salary I can command in this market. What does good look like in this field? Is there a way to push myself on even further.
+* What is the salary I can command in this market. 
+* What does good look like in this field? 
+* Is there a way to push myself on even further.
 
 ## What skills do you want to improve or develop?
 
@@ -16,9 +18,9 @@ Influence without authority. Deeper product management skills and data analytics
 
 ## What are 2-3 personal values that matter to you above all? For example, a common one is "to help people."
 
-Personal Growth and Improvement.
-Respect and being recognised.
-Helping others and helping teams to grow.
+* Personal Growth and Improvement.
+* Respect and being recognised.
+* Helping others and helping teams to grow.
 
 ## What are your top preferences for a compatible work environment (geographic location, company size, employment type, etc)? The list can be as long as you'd like!
 
@@ -30,6 +32,12 @@ Also would like that the company allowed time to develop outside of work.
 
 Mission statement: Lifting others by being the best version of myself.
 
-##Resources##
+## Resources ##
 
 https://career-resource-center.udacity.com/job-boards
+
+When researching for a new job you should carry out the research in the following manner: 
+* Primary products, 
+* History of the organisation, 
+* Company mission, leadership, 
+* Why you want to work there,
